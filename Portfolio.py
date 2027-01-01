@@ -1,10 +1,9 @@
 import streamlit as st
-import requests
 import streamlit.components.v1 as components
 
 # --- PAGE CONFIGURATION ---
 st.set_page_config(
-    page_title="Siddhant Mahendra Pagare | Data Analyst & AI Automation",
+    page_title="Siddhant Mahendra Pagare | Data Analyst & AI Automation Engineer",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -208,14 +207,6 @@ st.markdown(
             font-size: 0.9rem;
         }
 
-        /* Form Inputs */
-        .stTextInput input, .stTextArea textarea {
-            background-color: #111827 !important;
-            color: #f8fafc !important;
-            border: 1px solid #334155 !important;
-            border-radius: 8px !important;
-        }
-
         /* Hero entrance animation */
         @keyframes fadeUpIn {
             from { opacity: 0; transform: translateY(24px); }
@@ -335,7 +326,7 @@ with about_col:
                 real-time logistics reporting and LLM-powered screening systems in n8n and Streamlit,
                 I focus on turning complex data into clear, automated decisions.
             </p>
-            <p class="muted" style="margin-bottom:0;">📍Pune, Maharashtra, India</p>
+            <p class="muted" style="margin-bottom:0;">📍 Pune, Maharashtra, India</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -612,35 +603,31 @@ with contact_info_col:
     )
 
 with contact_form_col:
-    with st.form("contact_form", clear_on_submit=True):
-        st.markdown("#### Send a Message")
-        sender_name = st.text_input("Your Name", placeholder="Jane Doe")
-        sender_email = st.text_input("Your Email", placeholder="jane@example.com")
-        sender_message = st.text_area("Message", placeholder="Write your message here...", height=120)
-        submitted = st.form_submit_button("Send Message", use_container_width=True)
-
-        if submitted:
-            if not sender_name.strip() or not sender_email.strip() or not sender_message.strip():
-                st.warning("Please fill in your name, email, and message.")
-            else:
-                try:
-                    response = requests.post(
-                        "https://formsubmit.co/ajax/siddhantpagare913@gmail.com",
-                        data={
-                            "name": sender_name,
-                            "email": sender_email,
-                            "message": sender_message,
-                            "_subject": f"Portfolio Message from {sender_name}",
-                        },
-                        headers={"Accept": "application/json"},
-                        timeout=10,
-                    )
-                    if response.status_code == 200:
-                        st.success("Message sent! Siddhant will get back to you soon.")
-                    else:
-                        st.error("Could not send right now. Please click 'Email Me (Gmail)' on the left.")
-                except Exception:
-                    st.error("Network error while sending. Please use the 'Email Me (Gmail)' button.")
+    st.markdown(
+        """
+        <div class="card">
+            <h4 style="color:#f8fafc; margin-top:0; margin-bottom:1rem;">Send a Message</h4>
+            <form action="https://formsubmit.co/siddhantpagare913@gmail.com" method="POST" target="_blank">
+                <input type="hidden" name="_subject" value="New Portfolio Message!">
+                <input type="hidden" name="_captcha" value="false">
+                <label style="color:#cbd5e1; font-size:0.88rem; display:block; margin-bottom:0.3rem;">Your Name</label>
+                <input type="text" name="name" placeholder="Jane Doe" required
+                    style="width:100%; padding:0.65rem; margin-bottom:0.9rem; background:#0b1120; color:#f8fafc; border:1px solid #334155; border-radius:8px; box-sizing:border-box;">
+                <label style="color:#cbd5e1; font-size:0.88rem; display:block; margin-bottom:0.3rem;">Your Email</label>
+                <input type="email" name="email" placeholder="jane@example.com" required
+                    style="width:100%; padding:0.65rem; margin-bottom:0.9rem; background:#0b1120; color:#f8fafc; border:1px solid #334155; border-radius:8px; box-sizing:border-box;">
+                <label style="color:#cbd5e1; font-size:0.88rem; display:block; margin-bottom:0.3rem;">Message</label>
+                <textarea name="message" rows="4" placeholder="Write your message here..." required
+                    style="width:100%; padding:0.65rem; margin-bottom:1rem; background:#0b1120; color:#f8fafc; border:1px solid #334155; border-radius:8px; box-sizing:border-box; font-family:Inter, sans-serif;"></textarea>
+                <button type="submit"
+                    style="width:100%; padding:0.7rem; background:linear-gradient(90deg, #6366f1, #06b6d4); color:#ffffff; border:none; border-radius:8px; font-weight:600; font-size:0.95rem; cursor:pointer;">
+                    Send Message
+                </button>
+            </form>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
 # --- FOOTER ---
 st.markdown(
