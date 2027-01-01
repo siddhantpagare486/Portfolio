@@ -4,7 +4,7 @@ import streamlit.components.v1 as components
 
 # --- PAGE CONFIGURATION ---
 st.set_page_config(
-    page_title="Siddhant Mahendra Pagare | Data Analyst & AI Automation Engineer",
+    page_title="Siddhant Mahendra Pagare | Data Analyst & AI Automation",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="collapsed",
