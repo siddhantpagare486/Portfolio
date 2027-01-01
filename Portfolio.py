@@ -430,7 +430,7 @@ projects = [
         ),
         "skills": ["Python", "Google Colab", "NLP", "Hypothesis Testing", "Random Forest", "Decision Tree", "Linear Regression"],
         "links": [
-            ("🎥 Project Walkthrough", "ML Project.mp4"),
+            ("🎥 Project Walkthrough", "https://drive.google.com/file/d/16I5r9jaMNjvLTtyCs-P-rDODJ6cY0nLe/view?usp=drive_link"),
         ],
     },
     {
@@ -455,7 +455,7 @@ projects = [
         ),
         "skills": ["Power BI", "DAX", "Power Query M", "Data Modeling"],
         "links": [
-            ("📊 Project Presentation (PPT)", "Excel+power bi.pptx"),
+            ("📊 Project Presentation (PPT)", "https://docs.google.com/presentation/d/1fHVOWUyM9BpIU-XKTEH9EZ8DHLc1Qr_0/preview"),
         ],
     },
     {
@@ -467,7 +467,7 @@ projects = [
         ),
         "skills": ["Power BI", "DAX", "Power Query M", "Data Modeling", "UI/UX Dashboard Design"],
         "links": [
-            ("🎥 Project Walkthrough", "Module 4 (power BI).mp4"),
+            ("🎥 Project Walkthrough", "https://drive.google.com/file/d/1jSjXm6Zwd_eU8SC4bnQsjFKM28lZ25T3/preview"),
         ],
     },
     {
@@ -479,7 +479,7 @@ projects = [
         ),
         "skills": ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
         "links": [
-            ("🎥 Project Walkthrough", "Paisabazaar capstone projec t module 2.mp4"),
+            ("🎥 Project Walkthrough", "https://drive.google.com/file/d/1zrbYSwOXLXJmbjVgkOHwcxTtsL2qMO2q/preview.mp4"),
         ],
     },
     {
@@ -491,7 +491,7 @@ projects = [
         ),
         "skills": ["Python", "Streamlit", "Gemini 1.5 Flash", "n8n Webhooks", "Prompt Engineering"],
         "links": [
-            ("🎥 Project Walkthrough", "AI Document Orc"),
+            ("🎥 Project Walkthrough", "https://drive.google.com/file/d/1EQqdzYKUIaFYHSvil-J4MkWf0InP7HMw/preview"),
             ("💻 GitHub Profile", "https://github.com/siddhantpagare486"),
         ],
     },
