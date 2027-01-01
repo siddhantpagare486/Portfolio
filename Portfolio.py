@@ -479,7 +479,7 @@ projects = [
         ),
         "skills": ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
         "links": [
-            ("🎥 Project Walkthrough", "https://drive.google.com/file/d/1zrbYSwOXLXJmbjVgkOHwcxTtsL2qMO2q/preview.mp4"),
+            ("🎥 Project Walkthrough", "https://drive.google.com/file/d/1zrbYSwOXLXJmbjVgkOHwcxTtsL2qMO2q/preview"),
         ],
     },
     {
